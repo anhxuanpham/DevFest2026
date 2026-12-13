@@ -81,6 +81,11 @@ test('static index HTML and all 9 local food photos are served with HTTP 200', a
   const html = await htmlRes.text();
   assert.match(html, /Snack Quest/);
   assert.match(html, /Surprise me/i);
+  assert.match(html, /href="\/favicon\.svg"/);
+
+  const faviconRes = await fetch(`${baseUrl}/favicon.svg`);
+  assert.equal(faviconRes.status, 200);
+  assert.match(faviconRes.headers.get('content-type') || '', /image\/svg\+xml/);
 
   const dataRes = await fetch(`${baseUrl}/get`);
   const { items } = await dataRes.json();
