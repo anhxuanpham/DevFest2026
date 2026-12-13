@@ -1,5 +1,7 @@
 # Snack Quest (DevFest 2026)
 
+> Bài lab của DevFest 2026 — **Unlock the Agentic Era – Mở khóa kỷ nguyên AI Agent**
+
 A cozy kawaii café web app that helps people choose a snack, built with Node.js 22+, Express, and plain HTML/CSS/JS.
 
 ## Features
